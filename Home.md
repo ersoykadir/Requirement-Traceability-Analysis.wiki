@@ -7,3 +7,4 @@ Welcome to the main page for the software project titled **Requirement Tracking 
 
 * [Discord](https://discord.gg/HNzJMenc)
 * [Shared Drive](https://drive.google.com/drive/folders/13mDDp3BtC4fbpP6reuU_6wFnzIteGj2x?usp=sharing)
+* [Weekly Zoom Meeting Link](https://boun-edu-tr.zoom.us/j/98503658266)

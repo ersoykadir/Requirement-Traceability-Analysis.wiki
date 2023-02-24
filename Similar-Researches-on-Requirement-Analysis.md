@@ -67,3 +67,24 @@ Main objectives of Develop Customer Requirements are the headlines:
 * Validate Requirements
 
 For this two process areas, CMMI specifies ‘what' needs to be done but does not specify ‘how to' do it. Therefore, it is applicable regardless of the SDLC model that you use. Moreover, it tries to ensure that proper REQM/RD can save on development costs if they are managed properly.
+
+### [Requirements Analysis Tool: A Tool for Automatically Analyzing Software Requirements Documents](https://link.springer.com/chapter/10.1007/978-3-540-88564-1_48)
+
+*Kunal Verma - Alex Kass,* The Semantic Web - ISWC 2008
+
+This study presents a tool for analyzing requirements both syntactically and semantically, called RAT. While there are existing tools for requirements analysis, they have not achieved high level of adoption. Fundamentally, the existing tools have the problem of requiring users to write requirements in formal notation or they allow natural language but limited in the kinds of analysis they can perform.
+
+RAT overcomes those problems by using standardized syntaxes, while allowing natural language. It also uses user-defined glossaries, helpful for both syntactic and semantic analysis. Glossaries capture the information about the phrases defined in syntaxes like \<agent\> and \<modal word\> and can be extended by users. They essentially contain information such as the class, super-class and description of the phrase. Examples for  both syntaxes and glossaries can be seen below.
+
+- StandardRequirement: \<agent\> \<modal word\> \<action\> \<rest\>
+
+Syntactic analysis done by using a deterministic finite automata to parse the requirements w.r.t. syntax rules and user-defined glossaries. To be more clear, for the “StandardRequirement" syntax above, a requirement like, `The system shall generate profit reports.` is cross checked with agent glossary, to find out if `The system` is an agent. Phrases that frequently result in ambiguous requirements are also checked here using problem phrase glossary. This syntactic analysis process results in extracting structured content from requirements document.
+
+For semantic analysis, RAT creates a semantic graph for all requirements in the document based on the extracted content and glossaries. The steps for creating the semantic graph are,
+
+1. Load the core requirements ontology in the Semantic Engine. The core requirements ontology is basic requirements ontology with different types of requirements formats (standard, business rule and conditional) and the information that each of them contain.
+2. Using the agent and action glossaries to create the agent and action classes and instances of agents and actions.
+3. Using the requirement relationship glossary to create requirements classification classes and their relationships.
+4. Using the extracted structured content to create instances of requirements.
+
+Having the semantic graph, information about agents, actions, requirements and the relations between them are represented as an OWL ontology. Using the ontology, RAT allows users to query the requirements for checking dependencies.

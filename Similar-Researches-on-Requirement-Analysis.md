@@ -91,6 +91,8 @@ Having the semantic graph, information about agents, actions, requirements and t
 
 ### [QuARS A NLP Tool for Requirements Analysis](https://www.semanticscholar.org/paper/QuARS%3A-A-NLP-Tool-for-Requirements-Analysis-Gnesi-Trentanni/e07583d8e66451d07a384df534e3e7b91ea0dad2)
 
+_Stefania Gnesi and Gianluca Trentanni_ - REFSQ Workshops 2019
+
 This paper presents QuARS (Quality Analyzer for Requirements Specifications), a tool to perform analysis of Natural Language (NL) requirements in a systematic and automatic way by means of natural language processing techniques with a focus on ambiguity detection. Helpful for automatically detecting potential linguistic defects.
 
 The approach provided by QuARS is mainly focused on lexical and syntactic quality aspects. It essentially aims to identify the sentences containing defects according to the quality model looking at: 

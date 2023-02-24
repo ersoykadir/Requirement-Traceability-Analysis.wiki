@@ -5,7 +5,7 @@ Based on this idea, there are many types of research made on analyzing the requi
 ## Similar Researchs
 
 ### [Analyzing Quality of Software Requirements; A Comparison Study on NLP Tools](https://ieeexplore.ieee.org/document/8895182) 
-_Afrah Naeem - Zeeshan Aslam - Munam Ali Shah_
+_Afrah Naeem - Zeeshan Aslam - Munam Ali Shah_, ICAC - 2019
 
 Initially, this study compares the features, functionalities, and quality indicators that each of five existing tools—QVscribe, QuOD, Innoslate, RAT, and RQA—addresses. In order to assess the quality of each requirement and specification document, they also suggest a brand-new instrument called the Requirement Assessment Tool (RAT).
 
@@ -24,7 +24,7 @@ The findings show that no tool currently in use is clearly superior than another
 
 ### [Software Requirement Analysis: Research Challenges and Technical Approaches](https://ieeexplore.ieee.org/document/8355322)
 
- _Senay Tuna Demirel  - Resul Das_
+ _Senay Tuna Demirel  - Resul Das_, ISDFS - 2018
 
 The first goal of this study is to comprehend the problems and difficulties in software requirement analysis. Second, they attempt to comprehend the various techniques for requirement management in various SDLC methodologies throughout the paper and look at the standards to better grasp what must be done for successful requirement management.
 

@@ -88,3 +88,39 @@ For semantic analysis, RAT creates a semantic graph for all requirements in the 
 4. Using the extracted structured content to create instances of requirements.
 
 Having the semantic graph, information about agents, actions, requirements and the relations between them are represented as an OWL ontology. Using the ontology, RAT allows users to query the requirements for checking dependencies.
+
+### [QuARS A NLP Tool for Requirements Analysis](https://www.semanticscholar.org/paper/QuARS%3A-A-NLP-Tool-for-Requirements-Analysis-Gnesi-Trentanni/e07583d8e66451d07a384df534e3e7b91ea0dad2)
+
+This paper presents QuARS (Quality Analyzer for Requirements Specifications), a tool to perform analysis of Natural Language (NL) requirements in a systematic and automatic way by means of natural language processing techniques with a focus on ambiguity detection. Helpful for automatically detecting potential linguistic defects.
+
+The approach provided by QuARS is mainly focused on lexical and syntactic quality aspects. It essentially aims to identify the sentences containing defects according to the quality model looking at: 
+
+1. Unambiguity: the capability of each requirement to have a unique interpretation.
+2. Clarity: the capability of each requirement to uniquely identify its object or subject.
+3. Understandability: the capability of each requirement to be fully understood when used for developing software and the capability of the Requirement Specification Document to be fully understood when read by the user.
+
+Paper splits defect identification into lexical and syntactical analysis. Defects found by identifying candidate defective words that are in the corresponding set of dictionaries. The dictionaries are editable and extendible. 
+
+Lexical analysis capture checks for optionality, subjectivity, vagueness, weakness defects.
+
+- **Optionality :** Requirement contains an optional part i.e. possibly, eventually, in case, if possible, if
+appropriate, if needed, . . . .
+- **Subjectivity :** Requirement expresses personal opinions or feelings, i.e. similar, similarly, having
+in mind, take into account, as [adjective] as possible,. . . .
+- **Vagueness :** Requirement contains words having a no uniquely quantifiable meaning i.e. adequate, bad, clear, close, easy, far, fast, good, in front, near,
+recent, significant, slow, strong, suitable, useful, . . . .
+- **Weakness :** Sentence contains a ”weak” verb. A verb that makes the sentence not imperative is considered weak (i.e. can, could, may, . . . ).
+
+Syntactical analysis” capturing implicity, multiplicity and under-specification defects.
+
+- **Implicity :** Requirement does not specify the subject or object by means of its specific name but uses a pronoun or other indirect reference i.e. Demonstrative adjectives (this, these, that, those) or Pronouns (it, they...) etc.
+- **Multiplicity** : the occurrence of multiplicity-revealing terms: and/or, or, ... is considered a multiplicity indicator, as well as the presence of itemized lists.
+- **Under-specification** : Requirement contains a word identifying a class of objects without a modifier specifying an instance of this class. (flow instead of data flow, control flow, access instead of write access, remote access, authorized access, testing instead of functional testing, structural testing, unit
+testing, etc. )
+
+When analysis performed, a log file is created. It contains Coleman-Liau Formula readability metric and defect rate (i.e. the number of defective sentences / the total number of sentences).
+
+Paper ends with feedbacks from the experiments that QuARS is used on:
+- **Effectiveness of the tool in finding defects:** The number of defects found in the NL requirement document depends more on the experience and skill of the requirements engineer than on the company maturity.
+- **Frequency and typology of false positives**: The rate of false positives respect to actual defects has been rarely over 10%.
+- The effort required to perform the analysis of a requirements document is relatively low.

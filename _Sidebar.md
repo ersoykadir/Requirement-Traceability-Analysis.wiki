@@ -12,7 +12,7 @@
 
 ## Meeting Notes
 
-* Meeting Notes Template
+* [Meeting Notes Template](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-Notes-Template)
 
 <details open><summary>Meeting Notes</summary>
 

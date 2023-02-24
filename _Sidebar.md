@@ -6,8 +6,8 @@
 
 ## Partners
 
-  * Kadir Ersoy
-  * Ecenur Sezer
+  * [Kadir Ersoy](https://github.com/ersoykadir)
+  * [Ecenur Sezer](https://github.com/codingAku)
 
 
 ## Meeting Notes

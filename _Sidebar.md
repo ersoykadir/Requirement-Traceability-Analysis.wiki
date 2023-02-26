@@ -15,7 +15,7 @@
 * [Meeting Notes Template](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-Notes-Template)
 
 <details open><summary>Meeting Notes</summary>
-
+ [Meeting 1 - 27.02.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-1---27.02.2023)
 </details>
 
 

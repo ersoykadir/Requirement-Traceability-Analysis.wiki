@@ -1,6 +1,6 @@
 
 ## Introduction   
-Welcome to the main page for the software project titled **Requirement Tracking Analysis Tool**. This project focuses on analyzing a requirement's life and its relations with other items in both ways (forwards and backward) in an application. The professors of Boğaziçi University, Suzan Üsküdarlı and Fatma Başak Aydemir supervise the project. It will be presented as the bachelor project of Kadir Ersoy & Ecenur Sezer. 
+Welcome to the main page for the software project titled **Requirement Traceability Analysis Tool**. This project focuses on analyzing a requirement's life and its relations with other items in both ways (forwards and backward) in an application. The professors of Boğaziçi University, Suzan Üsküdarlı and Fatma Başak Aydemir supervise the project. It will be presented as the bachelor project of Kadir Ersoy & Ecenur Sezer. 
 
 
 ## Communication Environments

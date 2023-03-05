@@ -395,5 +395,72 @@ The main problems they point out:
 - Undefined acronyms
 - Mismatch of lingo in high-level and low-level documents
 
+_Evaluation by the reader: Introduces keyword based IR techniques clearly. One thing to mention is they have used manual semantic relations on thesaurus method, maybe this can be improved with current semantic search engines._
 
+### [Automating Traceability Link Recovery through Classification](https://dl.acm.org/doi/abs/10.1145/3106237.3121280)
 
+*Chris Mills,* ESEC/FSE 2017
+
+The Traceability Link Recovery (TLR) approaches are mostly leveraging Information Retrieval techniques. These approaches still require significant human effort, as a human analyst needs to manually inspect the list of recommended links and decide which ones are valid.
+
+This paper aims to automate TLR by re-imagining it as a binary classification problem. The approach is to automatically classify each link as valid or invalid via machine learning classification.
+
+To represent traceability links, paper introduces three types of features:
+
+- IR Ranking: The similarity of the two documents in a possible link as a pair of ranks derived from using either document as a query to find the other.
+- QQ: These features help the model differentiate cases in which IR Ranking features are high because the link is invalid from those in which the features are artificially elevated due to one
+or both documents being poor quality queries.
+- Document Statistics: These features represent basic statistics about the documents, namely
+    - The size of each document (i.e., number of non-unique words),
+    - The size of each document’s vocabulary (i.e., number of unique words),
+    - The percentage of terms that overlap between the two documents
+
+Using these features, paper investigates several classification algorithms: Random Forest, Decision Trees, Naive Bayes and k-nearest neighbours.
+
+An important aspect to mention is that the datasets which paper uses to evaluate the classification algorithm’s performance have class imbalance between valid and invalid links. Percentage of valid links is around %7 percent, so the classification using these datasets might have poor predictive performance. They try to avoid this by some oversampling and undersampling techniques.
+
+To evaluate the results, they have two metrics:
+
+- True Positive Rate: Percentage of true predicted valid links w.r.t all valid class.
+    - TPR = $\frac{TP}{TP+FN}$ ( TP (true positives) and FN (false negatives) )
+- False Positive Rate: Percentage of invalid links predicted to be valid links.
+    - FPR = $\frac{FP}{FP+TN}$ ( FP (false positives) and TN (true negatives))
+
+<img src="https://user-images.githubusercontent.com/49765256/222985409-50c38a03-7927-426b-b432-fbc24d256010.png" width=45% height=35%>
+
+Results show that Random Forests have best TPR and FPR at undersampling and best FPR at Oversampling. For both cases, more important metric is the FPR, since the ultimate goal of the paper is to develop a fully automated approach. This is because the aim is to minimize the false positives so that a user would not be needed to refute false positives later on.
+
+For future work, they aim to improve the approach by performing more in-depth feature engineering to optimize the performance. Also they are looking for additional mechanisms to address the inherent class imbalance problem.
+
+### [Best Practices for Automated Traceability](https://ieeexplore.ieee.org/document/4249808)
+
+*J Cleland-Huang - B Berenbach - S Clark - R Settimi - E Romanova, IEEE C*omputer journal, volume 40, 2007
+
+The paper starts with discussing that traditionally, trace links are stored in spreadsheets, text files, databases, or requirements management (RM) tools, and such links tend to deteriorate during the life-time of a project. They suggest that these manual traces are often created in an ad-hoc fashion and tend to be inconsistent and incomplete.  
+
+Then, an information retrieval method, probabilistic network (PN) model is introduced and evaluated. PN is very similar to vector-space model. Both types of algorithms calculate similarity score based on frequency and distribution of terms in the artifacts. They belong to the tf-idf(term frequency-inverse document frequency) family, which considers rarer terms to be stronger indication of a potential link. 
+
+A tool, Poirot, is implemented with PN and it returns a set of candidate links for assessment. A human analyst is provided with these possible links and required to make decisions about the correctness of the links. Poirot is evaluated with several data sets. The metric of evaluation is recall and precision. First one is the percentage of returned links w.r.t. all valid links. Latter is the percentage of correct links within the returned links. ( There is a tradeoff between recall and precision, as one increases, the other decreases.)
+
+<img src="https://user-images.githubusercontent.com/49765256/222986060-75ccc514-aa9a-462d-b832-500e9cf52f36.png" width=35% height=35%>
+
+Best Practices:
+
+The paper defines several categories for best practices in automated traceability. 
+
+- Establishing a traceability environment,
+    - Trace for a purpose: Stakeholders create numerous artifacts, which introduces vast number of links. Several different types of artifacts created and stakeholders are interested in different subsets of the artifacts and have different traceability needs. Making up-front decisions and explicitly modeling the traceability needs of each stakeholder avoids the creation random links and supports automated traceability.(Figure 4)
+    - Define a suitable trace granularity: Decide on the appropriate level of trace granularity for each artifact type. For example, when tracing to UML class diagrams, a trace can be generated at the package, class, or method level.
+    - Support in-place traceability: Wide variety of third-party case tools are used to manage artifacts, and traceability should be provided to these artifacts as they reside within their native environments.
+
+<img src="https://user-images.githubusercontent.com/49765256/222985928-15f02d3a-5285-4ffa-876b-34ce902adbdb.png" width=35% height=35%>
+<img src="https://user-images.githubusercontent.com/49765256/222986011-391428ab-72c2-4444-8845-110d33722937.png" width=22% height=35%>
+
+- Creating traceable artifacts
+    1. Use well-defined project glossary,
+    2. Write quality requirements,
+    3. Construct a meaningful hierarchy
+    4. Bridge the intradomain semantic gap: The artifacts are generated by various groups of stakeholders which use different terminologies for the same concepts. Defining intra-domain synonyms is helpful
+    5. Create rich content: Incorporating domain knowledge improves traceability.(Figure 6)
+
+_Evaluation by the reader: Most of the traceability papers I have read mentions the need for traceability in safety-critical systems. In this paper, there is also a mention to that issue and they extend this fact by providing that organizations building safety-critical systems are often legally required to demonstrate that all parts of the code trace back to valid requirements. Seems interesting. Other than that, paper provides best practices for developers and stakeholders to improve automated traceability._

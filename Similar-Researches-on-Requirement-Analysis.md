@@ -328,7 +328,72 @@ Complexities concerning traceability;
     - Is the trace up to date? This depends upon whether the traced artifacts reflect the latest project status.
 
 
+### [Improving Requirements Tracing via Information Retrieval](https://ieeexplore.ieee.org/document/1232745)
 
+*Jane Huffman Hayes - Alex Dekhtyar - James Osborne*, Proceedings 11th IEEE International Requirements Engineering Conference, 2003
+
+The aim of the paper is to embed information retrieval (IR) techniques into requirements tracing. The paper presents three IR algorithms, evaluates the performance of these algorithms with respect to a human analyst and an existing requirements tracing tool.
+
+As most of the papers point out, requirements tracing is time consuming, error-prone and person-power intensive task. This paper focuses on easing the burden for the cases where requirements traceability matrix (RTM) does not exist, which they call `after-the-fact` requirement tracing. They evaluate their results based on two metrics;
+
+- **recall:** the percentage of actual matches, in other words, total number of candidate links as a ratio to all
+- **precision:** the percentage of correct matches as a ratio to the total number for candidate links.  ****
+
+Among various methods of IR, paper presents and chooses to use keyword-based retrieval. In a nutshell, keyword-based IR determines important keywords for each document. Then the user query is also analyzed for keywords and the relevance of documents to the query is expressed using a similarity measure.
+
+For various models of keyword-based IR, vector model is explained and used in paper. This model represents each document as a vector of keywords and their weights that signifies the importance of the word to the document collection.
+
+Weights are calculated as:
+
+- $w_i = tf_i(d)*idf_i$
+- $tf_i(d)$ is the term frequency of the i’th keyword in document.
+    - Number of occurences of the term in document
+- $idf_i$ is the inverse frequency of the i’th term in the document collection.
+    - $idf_i = log_2(\frac{n}{df_i})$
+    - $df_i$ is the total number of documents containing the ith term.
+    - n is the size of the document collection
+
+Basically, the importance of a term is judged by how often it is found in the document and how discriminating the term is. Which means, the terms that are less frequent in the whole collection has more importance. 
+
+The user query is also vectorized similarly and the similarity of query vector and any document vector calculated by cosine similarity.
+
+The paper then presents two ways to extend this vector model:
+
+- **Retrieval based on user feedback**: Updating weights based on user feedback and allowing the documents that user declared to be relevant to get higher similarity rating.
+- ********************Thesaurus-based retrieval:******************** This one takes also into account synonymous words.
+    - One problem I have here was that they seem to use adhoc lists of synonym pairs
+        - This might be improved by user glossaries of documents and also semantic search engines.
+
+Moving on to the topic of requirements tracing, they formed a universe of documents (D = R u S), where R is the list of requirements and S is the list of lower-level design elements. Then, each document is represented as the vector of term weights.
+
+So, the process of candidate link lists, reduced to the procedure of computing the matrix of similarities between requirements vectors and design vectors. The formed candidate list is sorted in the order of decreasing similarity. This list can also be further pruned, via filtering top five links or setting a threshold similarity value. 
+
+Before evaluation, paper presents some issues that might be problematic for the use of IR in requirements tracing;
+
+- Size of the domain: IR methods usually work well with large domains. The domain of requirements documents might be small for the efficient use of these methods. Also the requirements documents have limited vocabulary, which poses similar issues defined above.
+- Implications of domain size: The possibility of false positives increase as the size of domain decreases.
+- Query interdependence: Usually IR queries assumed to be independent, however our queries are requirements and they very often related to each other. So there might be a need for secondary analysis, to check similarities between requirements as well.
+
+On evaluation process, they have used three different methods,
+
+- Vanilla vector based retrieval
+- Retrieval with key-phrases
+    - They have incorporated technical terminology, with the help of glossaries of requirements documents.
+- Thesaurus retrieval
+    - They tried to built a thesaurus. Each entry is a triple(k1, k2, a) where k1 and k2 are terms in the vocabulary and the “a” is the perceived similarity coefficient.
+    - They expect analysts to assign these similarity coefficients which might be time consuming.
+    
+
+The produced model is compared with a human analyst and an existing tracing tool. The results suggest that the model outperforms both in terms of recall and sometimes in terms of precision.
+
+<img src="https://user-images.githubusercontent.com/49765256/222984786-e87a0416-b71c-4d3a-b049-02174fe0afd2.png" width=35% height=35%>
+<img src="https://user-images.githubusercontent.com/49765256/222984793-d05f54cb-d5e9-4c5d-aa02-82d20c3bc231.png" width=25% height=35%>
+
+The main problems they point out:
+
+- Incomplete or ambiguous requirement documents,
+- Undefined acronyms
+- Mismatch of lingo in high-level and low-level documents
 
 
 

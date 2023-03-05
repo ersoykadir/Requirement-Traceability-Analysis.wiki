@@ -12,6 +12,8 @@
 
 ## Agenda
 ##### 1. Discussion of research results, topics on traceability
+##### 2. Glossary review
+##### 3. Milestones review
 
 
 ## Discussion

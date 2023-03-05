@@ -267,7 +267,65 @@ A RequirementSpecification is a requirement or group of requirements. Requiremen
 _Evaluation by the reader: Easy to comprehend with examples._
 
 
+### [Traceability Fundamentals](https://link.springer.com/chapter/10.1007/978-1-4471-2239-5_1)
 
+*J Cleland-Huang - OCZ Gotel - J Huffman Hayes - P Mäder - A Zisman*, Proceedings of the on Future of Software Engineering - 2014
+
+Tracing is associating two software artifacts. Software artifacts range from requirements and design documents to code itself. Ability to achieve traceability depends upon creation of navigable links.
+
+The traceability can enable processes such as change impact analysis, coverage analysis, dependency analysis etc. Contributing to better understanding the software, easing the process of development and maintenance.
+
+`Trace Artifact`: A traceable unit of data. Single requirement, cluster of requirements, UML classess, Java Classes etc. Trace artifacts has types such as requirements, design and test cases.
+
+`Trace Link`: Association between pair of artifacts, called source and target artifacts. The link can be traced in forward(source to target) and backwards directions or both. Trace links has types such as “implements”, “tests”, “refines", characterizing links that have similar structure and purpose.
+
+`Trace Relation`:All trace links created between two specific trace artifact types. For example, all links between requirements artifacts and test case artifacts.
+
+- Trace relation is commonly recorded within a **traceability matrix**.
+
+`TRACE`: Triplet of elements→ **Source artifact**, **Target artifact**, **Trace link**
+
+<img src="https://user-images.githubusercontent.com/49765256/222983998-d60850a5-46cb-49ee-b499-0489ddf92c03.png" width=50% height=50%>
+
+The challenge for traceability is that each of the elements, trace artifacts and trace links, needs to be acquired, represented, stored and then retrieved as a trace. 
+
+`Traceability strategy`, involves decisions about granularity, approaches for generating, classifying, representing and maintaining the artifacts etc.
+- Assessing the quality and the execution of the traceability solution, and implementing a feedback loop to improve it, is a critical part of the **traceability strategy** for a project.
+
+`Trace capture`: Creation of trace links concurrently with creation of the artifacts.
+
+`Trace recovery`: Creation of trace links after the artifacts that they associate have been generated and manipulated.
+
+`Traceability maintenance`: Updating pre-existing traces as changes are made to traced artifacts.
+
+<img src="https://user-images.githubusercontent.com/49765256/222984054-b350dcac-0bda-4b5a-90de-8f6a226e4a42.png" width=35% height=35%>
+<img src="https://user-images.githubusercontent.com/49765256/222984058-518e8b29-2d26-4625-810f-468788eed379.png" width=37% height=35%>
+
+`Traceability use`: Putting traces to use to support various software engineering activities, such as verification and validation, impact analysis and change management.
+
+- Traceability has both short-term and long-term use cases. 
+  - Short-term uses include requirements completeness analysis, requirements to acceptance test mapping.
+  - Long-term uses include determination of effects of changes to a software system.
+
+`Forward tracing`: Forward from source artifact to target. (from requirements through design to code)
+
+`Backward tracing`: Backward from target to source . (from code through design to requirements)
+
+`Vertical tracing`: Tracing artifacts at differing levels of abstraction ****such as from requirements to code.
+
+`Horizontal tracing`: Tracing artifacts at the same level of abstraction such as,
+
+- Traces between all the requirements created by ‘Mary’,
+- Traces between requirements that are concerned with the performance of the system,
+- Traces between versions of a particular requirement at different moments in time
+
+Complexities concerning traceability;
+
+- Issue of trace granularity.
+    - Do we create an atomic trace for each class method or for the cluster of methods within a class ?
+- Issue of traceability quality.
+    - Does the trace lead to the right code? This is a question of correctness.
+    - Is the trace up to date? This depends upon whether the traced artifacts reflect the latest project status.
 
 
 

@@ -21,4 +21,6 @@
 </details>
 
 
+## [Glossary](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Glossary)
+
 ## [Similar Researches](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Similar-Researches-on-Requirement-Analysis)

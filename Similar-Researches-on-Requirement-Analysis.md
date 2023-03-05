@@ -126,3 +126,151 @@ Paper ends with feedbacks from the experiments that QuARS is used on:
 - **Effectiveness of the tool in finding defects:** The number of defects found in the NL requirement document depends more on the experience and skill of the requirements engineer than on the company maturity.
 - **Frequency and typology of false positives**: The rate of false positives respect to actual defects has been rarely over 10%.
 - The effort required to perform the analysis of a requirements document is relatively low.
+
+
+### [An analysis of the requirements traceability problem](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=292398)
+_O.C.Z. Gotel and C.W. Finkelstein_ - Proceedings of IEEE International Conference on Requirements Engineering, 1994
+
+**Techniques for RT**
+Numerous techniques have been used for providing RT, including: cross referencing schemes,  keyphrase dependencies, templates,RT matrices, matrix sequences, hypertext, integration documents, and constraint networks. 
+
+**Research Methods** 
+Literature and Tool Reviews and surveys with different experience focus groups.
+
+**Tools:** Special-purpose tools support dedicated activities related to RE and some achieve restricted RT. For example: the KJ-editor provides traceability between ideas and requirements. Support is implicit in tool use, by automation of any mundane tasks needed to provide RT, and guidance is limited.
+
+**Modals:** Requirements Statement Language, process entity-relationship models, the Planning and Design Methodology.
+
+**Workbenches:** Automated Requirements Traceability System  and the Requirements Traceability and Management System
+
+**Why still RT problem exists?** 
+Following investigations with practitioners, we have found that the RT problem is not perceived to be uniform, and attribute its persistence to diverse definitions and a number of fundamental conflicts.
+
+**Most general definition of RT** 
+"Requirement traceability refers to the ability to describe and follow the life of a requirement, in both a forwards and backwards direction (i.e., from its origins. through its development and specification to its subsequent deployment and use, and through all periods of on-going refinement and iteration in any of these phases.”
+
+**Why Pre-RS is a quite important issue?** 
+ This requires visibility of the subtle interrelationships that exist between requirements early on. Pre-RS traceability was also required to: Yield improvements in quality, as previously closed issues (even decisions about how to conduct the RE exercise itself), could be made explicit, possible to re-open, and possible to re-work. Provide more economic leverage, as to use and maintain an RS in practice, it is often necessary to reconstruct an understanding of how it was produced, which is currently error-prone and costly.
+**How to obtain Pre-RS information?** - With additional computer metaphors, so that more RE activities can be carried out on-line, more of this information could be produced as a by-product of main activities. Advances here can be informed through the use of ethnography, or ethnomethodology, to study and describe the details of requirements production, use, and manipulation.
+
+In conclusion, to achieve any order of magnitude improvement with the RT problem, there is a need to re-focus research efforts on pre-RS traceability. Of particular concem is the intrinsic need for the on-going ability to rapidly locate and access those involved in specifying and refining requirements, to facilitate their informal communication. Continuous and explicit modelling of the social infrastructure in which requirements are produced, specified, maintained, and used (reflecting all changes), is fundamental to this re-orientation
+
+_Evaluation by reader - Although the conclusion is clear, the research methodology is explained complicated, hard to follow._ 
+
+### [Implementing Requirements Traceability: A Case Study](https://0-ieeexplore-ieee-org.seyhan.library.boun.edu.tr/document/512549)
+_B. Ramesh, T. Powers, C. Stubbs, M. Edwards_ - Proceedings of 1995 IEEE International Symposium on Requirements Engineering, 1995
+
+**Different approaches of different actors to RT** 
+
+To the customer, traceability could mean being able  to certain tha(, the system requirements are satisfied. The maintenance engineer's primary concern with traceability may be how a change in a requirement will affect a system, what modules are directly affected and what other modules will experience residual effects.
+The WST was chosen as the subject of this case study after an extensive search for an organization that uses traceability, not only to satisfy the standards or project sponsor's requirements, but as an important component of its systems development and management activities.
+In this effort, therefore, it is nearly impossible to "trace back from requirements"  to their sources. WST, however, maintains rationale behind requirements, "reengineering" them whenever feasible. Throughout WST, stakeholders create source documents capturing various types of traceability information identified in the figure. These documents include design rationale and requirements rationale through the engineer's notebook and requirements tracing through traceability matrices. Though WST requires the capture of design and requirements rationale, this information is not captured in any predefined format. WST requires documentation on how requirements are defined by stakeholders or modified by change proposal requests. **Further, higher level requirements are iteratively refined to derive lower level requirements.** Requirements that identify system constraints and dictate the system design activity are explicitly identified. Also, traceability information on how the requirements are allocated to the system components is captured.
+The WST first identifies the requirements for a proposed system from the customer's project management plan. These requirements are then referred back to the customer to ensure that the interpretation by WST is accurate. With a complete list of validated requirements, management estimates the size and scope of the project. Using heuristics, management determines the projected staffing level required for the project and ultimately, developing a bid for the project. Traceability information relating requirements and these projections are maintained to assess impacts of changes
+The most significant use of traceability throughout this project was observed through the system engineer's "Engineer's Notebook." The data captured is in free text form, which requires a disciplined engineer to ensure effectiveness. The notebook captures the engineer's design rationale explaining why the system was designed the way it was. This information could prove invaluable throughout life cycle maintenance and on the development of similar systems.
+It should be noted that the absence of a common and well defined perspective on traceability is a major factor that contributes to the wide variation in the current practices. For instance, in ADIP, the engineer's notebooks that include design rationale information are maintained in a free form text, and the level of detail and the type of information captured vary very widely among engineers. Standardization of the form and content of such information will ensure that the data captured is useful and consistent. ADIP has addressed the issue by defining templates for several reports that are produced as a part of the traceability scheme.
+
+**Need for traceability**
+
+The first step in the re-engineering process was to identify the original requirements of the system. This involved identifying low level requirements resulting from various levels of decisions, such as hardware and interface design decisions. The development team conducted and reviewed trade studies, studied operators manuals, and examined code line by line in an effort to understand the original requirements and design. Ultimately, the staff had to back-hire engineers from the initial project, at a significant cost, to assist in determining the detailed requirements. Had the initial system been developed with traceability, the majority of this time and effort could have been saved. It was estimated that ten employees lost over six months of productive work time, resulting in over 60 lost workmonths.
+WST experience suggests that the costs associated with implementing a comprehensive traceability scheme can be justified in terms of better quality of the product and the systems development and maintenance process with potentially lower life cycle costs.
+The system designer plans on using the traceability information captured in the CASE tool to trace proposed requirement changes to the CSU level, thus identifying which modules a change will effect. This will greatly enhance the system maintenance effort by providing an automated means for capturing the system's design rationale and residual changes caused by the change of a requirement. The system designer also plans on using traceability to determine which test plans and documentation are effected by a change so that they could be updated and rewritten. The software designer used traceability as a "fit and function" verification tool. The system requirements, as stated when the system was originally written in Jovial, were verified as still being correct.
+
+In conclusion, WST experience suggests that the costs associated with implementing a comprehensive traceability scheme can be justified in terms of better quality of the product and the systems development and maintenance process with potentially lower life cycle costs.
+
+_The research steps, lessons learned and the experiment company explained very clearly. With narrative writing, it was quite easy to follow the study and what they mean._
+
+### [Issues in the development of a requirements traceability model](https://0-ieeexplore-ieee-org.seyhan.library.boun.edu.tr/document/324849)
+_B. Ramesh
+, M. Edwards_ - Proceedings of the IEEE International Symposium on Requirements Engineering, 1993
+
+Our goal is to develop a model that represents traceability information at the level of systems design, relating requirements to all system components. Further, such a model should not only discuss the kinds of linkages or relationships that should be maintained, but also the reasoning that can be performed with such information.
+
+**Difference between forward and backward traceability -** forward traceability allows one actually to see where requirements materialize in the finished system. Backwards traceability is provided when a requirement is referenced by a design element. Though one of the most critical uses of traceability is ensuring that a design element satisfies a requirement, the existence of such a link may not answer the question: are the functionalities of the design element required by requirements? To help answer this question, links need to be bidirectional in order to allow requirements to be traced forward from requirements to systems components, and backward, from systems components to requirements.
+
+**Rationale concept -** Traceability linkages to represent rationale would capture the why or reason for design decisions. Tracking relationships among design objects, and understanding how and which of those objects is affected by change, is vital in the maintenance of the system.
+Different usages of traceability - The systems designer needs traceability in order to examine the logic behind the system; “Traceability could be very useful for justifying why you did something the way you did it.
+“The project manager needs traceability for tracking milestones”
+Some accountability information that could be captured using traceability linkages include: design elements designed by, validated by, and modified by development personnel.
+
+In conclusion, the research suggests that a comprehensive model of traceability should include semantic models that can support various stakeholders in systems development activities. Models that capture essential features of the systems development process, such the design rationale are components of a useful traceability scheme. Further, such models should be supported by reasoning mechanisms to support various stakeholders. Development of such models and reasoning mechanisms are the primary goals of our ongoing research.
+
+_Evaluation by the reader: Short but effective, common terminology explained clearly._
+
+### [PRO-ART: enabling requirements pre-traceability](https://0-ieeexplore-ieee-org.seyhan.library.boun.edu.tr/document/491432)
+_K. Pohl_ - Proceedings of the Second International Conference on Requirements Engineering, 1996
+
+There exist some approaches and even commercial tools (e.g. RT from Teledyne Brown Engineering, RTM from Marconi Systems Technology, RDD 100 from Ascent Logic Cooperation) which support traceability between requirements (focusing on the trace of hierarchical decompositions) and between the requirements specification and documents produced during later development stages, e.g. design documents. They support the requirements engineer in keeping track of requirements and ensuring that all requirements are properly flowed down to all levels with no requirement lost and none added. Unfortunately, these approaches tend to neglect requirements pre-traceability, i.e. the elicitation of the requirements, their definition and their evolution. Their model includes ways to capture some information during the development to provide pre-traceability.
+
+<img src="https://user-images.githubusercontent.com/64018144/222958333-2cfd2ac5-8d42-4802-8ef0-f447d253fcf7.png" width=30% height=30%>
+
+_Source: [Using RDD to support the system engineering process](https://doi.org/10.1002/j.2334-5837.1992.tb01522.x)_
+
+Towards a framework for requirements pre-traceability we organize our contribution along three questions to which each approach to requirement pre-traceability has to provide explicit (or implicit) answers: 
+* What kind of information has to be recorded?
+* How to structure the information ?
+* How to capture the information ? 
+
+**What kind of information has to be recorded?**
+
+* information along the representation dimension, i.e. the different representation formats used during the process and their relations; 
+* information along the specification dimension, i.e. the content of the specification independent of its representation according to some guidelines, standards, or domain models; 
+* information along the agreement dimension, i.e. the different viewpoints of the stakeholders, arguments, alternative solutions, and decisions made during the process; 
+* relations between these kind of informations, i.e. dependencies which exist between the recorded trace objects, e.g. which particular decision caused the creation of a new requirement; 
+* the actual process performance, i.e. relating the information to the process steps and the agents (humans/tools) by which it was produced.
+
+**How to structure information?**
+
+* A unique hypertext model for structuring informal representations like natural language descriptions, pictures, tables etc.
+* An extended Entity-Relationship model  for modelling the data view of the system;
+* A Structured Analysis model which consists of a data flow model (DFD) and a Data Dictionary for modelling the functional view of the system;
+* The object model and behavior model for modelling the object-oriented view as well as the behavior of the system.
+
+**How to capture information?**
+
+First, we assume that the information must be recorded during process execution since it is almost impossible to construct the trace after the requirements specification has been established. Second, trace capture must be, as far as possible, automated. On the one hand, the manual recording of trace information would cause an additional workload for the people performing the process and would therefore make traceability costly and labor-intensive. On the other hand, manually recorded traces are often subjective and idealized, i.e. traces are adapted to certain expectations, e.g. to conform to predefined plans. Thus, manually recorded traces often do not reflect reality. However, fully automated trace capture is impossible due to the large amount of informal information used during requirements engineering, e.g. minutes of meetings or interview notes. Structuring and relating this information can only be done by human experts. Nevertheless, the contribution in this section shows that a suitable requirements engineering environment can be made responsible for the majority of the trace capture job and can help the requirements engineer in capturing correct traces.
+Thus, the traces which are (almost) automatically captured by the PRO-ART environment consist of (a) the products produced, (b) the dependencies between product parts created by single or nested actions, and (c) the human agent and the tool actions by which the trace was captured, plus other annotations (e.g., relevance of the dependency).
+
+The applicability of these results has been demonstrated by a prototypical process centered requirements engineering environment, called PRO-ART. PRO-ART records the traces in a central process repository, offers interactive and situated methodical advice to the requirements engineer, and supports consistent change integration.
+
+_Evaluation by the reader: The information capture process is highly complicated. The modal explanation clear._
+
+### [A Framework for Requirements Traceability in UML-based Projects](https://citeseerx.ist.psu.edu/documentrepid=rep1&type=pdf&doi=fa6c1d44c576ede34d195d96288feab77fed0a99)
+
+_Patricio Letelier_
+
+The aim of this work is to present a framework for configuring requirements traceability by integrating textual specifications and UML model elements. Our approach can be applied to any software process based on UML and it can be customized according to the specific traceability needs of the project.
+1. Traceability links between different types of specifications allow validating that the system functionality covers the stakeholders expectations, that there is not superfluous functionality implemented, and performing impact analysis when requirements change.
+1. Contribution structures, that is, the links between stakeholders and specifications allow improving the communication and cooperation among stakeholders, and guaranteeing that the contribution of every individual is considered and registered.
+1. Rationale associated to specifications, including alternatives, decisions, assumptions, etc. contribute to improve the understanding and acceptance of the system from the stakeholders, and to improve change management avoiding studying again considerations already excluded. This is possible thanks to making accessible the solutions, their fundaments, and the excluded alternatives.
+
+**Traceability information definition:**
+
+requirements, rationale, allocation of requirements to model and implementation elements, and eventually, test.
+
+**The UML Model elements** - In requirements traceability we can identify two activities:
+ (a) configuration of traceability according to the project needs
+ (b) specify and exploit traceability information during the software development and maintenance. We will focus on the configuration activity applying our UML profile for traceability
+
+Globally speaking, we are concerned with two types of entities: **TraceableSpecification and Stakeholders**. Stakeholders are responsible of creating and modifying specifications. A TraceableSpecification is a software specification with a certain granularity level, that is, it can be a document, a model, a diagram, a section in a document, a text specifying a non-functional requirement, a use case, a class, an attribute, etc. The granularity for a TraceableSpecification is defined by means of the aggregation with the role name partOf. The type of entity TraceableSpecification is a **generalization** of RationaleSpecification, RequirementSpecification, TestSpecification, and OtherUML_Specification. A TraceableSpecification can belong to more than one of such subtypes, for instance, when a document includes several types of specifications (using partOf).
+
+A RequirementSpecification is a requirement or group of requirements. Requirements, according to how they are expressed, can be classified as TextualRequirements (requirements expressed using a text piece) or UML_UseCase (the corresponding UML model element for representing a functional requirement). A RationaleSpecification establishes, for instance: fundaments, alternatives or assumptions associated to a TraceableSpecification. Eventually, a TestSpecification defines a test for validating a requirement or verifying a UML model element (for instance: verifying a source code file that is the implementation of a class or component). Generalizations whose parent classes are TraceableSpecification and RequirementSpecification are defined as “incomplete” allowing the definition of other types of specifications that can be interesting for traceability. For instance, some specifications that are neither textual nor standard UML are: videos, images, voice, etc. These specifications usually correspond to fundaments, and are useful during the revision and assessment of analysis and design models. However, they could also be a particular media for expressing a RequirementSpecification, for instance, registering it in a video. The most generic type of traceability link is represented by the association with the role name traceTo which allows establishing traceability links between any TraceableSpecification. The rest of types of traceability links (modifies, responsibleOf, rationaleOf, validatedBy, verifiedBy and assignedTo) are more specific. The type of link named modifies allows establishing a relationship between Stakeholders and TraceableSpecifications that they modify. In a similar way, responsibleOf determines the Stakeholder who is responsible of the definition and maintenance of a TraceableSpecification. The type of link named validatedBy relates RequimementsSpecifications with the corresponding TestSpecifications that validate them. The type of link verifiedBy determines the TestSpecifications that verify a UML specification. Finally, the type of link assignedTo determines the UML model elements that realize certain requirements, for instance, the classes that realize a use case.
+
+<img src="https://user-images.githubusercontent.com/64018144/222958887-c0371a6a-645f-4901-9fb1-bad68333997f.png" width=55% height=55%>
+
+<img src="https://user-images.githubusercontent.com/64018144/222958925-55f9ffe7-d66f-431e-94e3-3e333ba4f411.png" width=35% height=35%>
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/64018144/222959009-86a41f27-de72-4a25-ba96-26f9b30a3444.png" align="center" width=60% height=60%>
+</p>
+
+_Evaluation by the reader: Easy to comprehend with examples._
+
+
+
+
+
+
+
+
+

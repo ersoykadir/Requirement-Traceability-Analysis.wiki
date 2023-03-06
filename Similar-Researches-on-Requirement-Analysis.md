@@ -266,6 +266,33 @@ A RequirementSpecification is a requirement or group of requirements. Requiremen
 
 _Evaluation by the reader: Easy to comprehend with examples._
 
+### [TraceLab: An Experimental Workbench for Equipping Researchers to Innovate, Synthesize, and Comparatively Evaluate Traceability Solutions](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vDBB56cAAAAJ&citation_for_view=vDBB56cAAAAJ:f2IySw72cVMC)
+
+*Ed Keenan, Adam Czauderna, Greg Leach, Jane Cleland-Huang et al.* - International Conference on Software Engineering (ICSE), 2012
+
+TraceLab provides an experimental environment in which researchers can design and execute experiments in TraceLab’s visual modeling environment using a library of reusable and user-defined components.
+TraceLab is constructed in .NET using the Windows Presentation Foundation (WPF). TraceLab experiments are composed from a set of executable components and decision nodes, all of which are laid out in the form of a precedence graph on a canvas.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/64018144/223064920-efccf60c-a1e1-499d-b634-2d35357952e0.png" width=55% height=55%>
+</p>
+
+Individual components used in this experiment were written in C# and Java. Components can be primitive or composite, depicted in the graph with sharp or rounded corners respectively.
+
+TraceLab’s component library is shown in the upper left hand side of the screen, while the data workspace depicting standard data structures used in this experiment is shown in the lower left hand side. This workspace is used at runtime to exchange data between components. Other features, not shown here include debugging utilities, decision nodes, and export functions. At runtime, execution starts with the start node and ends with the end node. Intermediate nodes can be executed in parallel as long as all of their prerequisite nodes have completed execution.
+
+A TraceLab component can be written using almost any memory-managed language such as C#, Java, C++/CLI, or Visual Basic. As depicted in the picture above, an ordinary class, or set of classes, can be integrated into TraceLab, by adding metadata information to the code, and then by importing the compiled code into the TraceLab component library. Metadata includes a name, a set of input parameters, a set of output parameters, and a description of the component. Input and output parameters must be standard TraceLab datatypes, which means that the programmer must either develop the component to use compatible datatypes, or else create an adapter. TraceLab datatypes support a wide array of primitives such as arrays, lists, integers, and strings, as well as community-defined data structures such as trace matrices, artifact lists, and dictionaries of terms. Researchers can also define their own datatypes.
+
+**At runtime**, TraceLab visually depicts the progress of an experiment by highlighting the components that are currently being executed. Any logging information defined in the component is output to the screen, and the current state of the workspace is also dynamically updated.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/64018144/223065117-e5524a05-d81c-477c-ae7b-6be5212ebc4c.png" width=75% height=75%>
+</p>
+
+The experiment, which is depicted in Figure 4, compared and combined the Vector Space Model (VSM), probabilistic Jensen and Shannon (JS) model, and Relational Topic Modeling (RTM) techniques. Researchers were able to construct the experiment using several built-in components as well as custom-built components for implementing additional functions such as Jensen-Shannon divergence, affine transformation, etc. In addition, they also developed new data types needed by the custom components.
+
+_Evaluation by the reader: The article is short and gives technical information. The examples given could be explained deeper for clearity._
+
 
 ### [Traceability Fundamentals](https://link.springer.com/chapter/10.1007/978-1-4471-2239-5_1)
 
@@ -464,3 +491,7 @@ The paper defines several categories for best practices in automated traceabilit
     5. Create rich content: Incorporating domain knowledge improves traceability.(Figure 6)
 
 _Evaluation by the reader: Most of the traceability papers I have read mentions the need for traceability in safety-critical systems. In this paper, there is also a mention to that issue and they extend this fact by providing that organizations building safety-critical systems are often legally required to demonstrate that all parts of the code trace back to valid requirements. Seems interesting. Other than that, paper provides best practices for developers and stakeholders to improve automated traceability._
+
+
+
+

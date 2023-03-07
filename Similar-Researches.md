@@ -153,7 +153,7 @@ Following investigations with practitioners, we have found that the RT problem i
  This requires visibility of the subtle interrelationships that exist between requirements early on. Pre-RS traceability was also required to: Yield improvements in quality, as previously closed issues (even decisions about how to conduct the RE exercise itself), could be made explicit, possible to re-open, and possible to re-work. Provide more economic leverage, as to use and maintain an RS in practice, it is often necessary to reconstruct an understanding of how it was produced, which is currently error-prone and costly.
 **How to obtain Pre-RS information?** - With additional computer metaphors, so that more RE activities can be carried out on-line, more of this information could be produced as a by-product of main activities. Advances here can be informed through the use of ethnography, or ethnomethodology, to study and describe the details of requirements production, use, and manipulation.
 
-In conclusion, to achieve any order of magnitude improvement with the RT problem, there is a need to re-focus research efforts on pre-RS traceability. Of particular concem is the intrinsic need for the on-going ability to rapidly locate and access those involved in specifying and refining requirements, to facilitate their informal communication. Continuous and explicit modelling of the social infrastructure in which requirements are produced, specified, maintained, and used (reflecting all changes), is fundamental to this re-orientation
+In conclusion, to achieve any order of magnitude improvement with the RT problem, there is a need to re-focus research efforts on pre-RS traceability. Of particular concern is the intrinsic need for the on-going ability to rapidly locate and access those involved in specifying and refining requirements, to facilitate their informal communication. Continuous and explicit modelling of the social infrastructure in which requirements are produced, specified, maintained, and used (reflecting all changes), is fundamental to this re-orientation
 
 _Evaluation by reader - Although the conclusion is clear, the research methodology is explained complicated, hard to follow._ 
 
@@ -222,7 +222,7 @@ Towards a framework for requirements pre-traceability we organize our contributi
 * information along the representation dimension, i.e. the different representation formats used during the process and their relations; 
 * information along the specification dimension, i.e. the content of the specification independent of its representation according to some guidelines, standards, or domain models; 
 * information along the agreement dimension, i.e. the different viewpoints of the stakeholders, arguments, alternative solutions, and decisions made during the process; 
-* relations between these kind of informations, i.e. dependencies which exist between the recorded trace objects, e.g. which particular decision caused the creation of a new requirement; 
+* relations between these kind of information, i.e. dependencies which exist between the recorded trace objects, e.g. which particular decision caused the creation of a new requirement; 
 * the actual process performance, i.e. relating the information to the process steps and the agents (humans/tools) by which it was produced.
 
 **How to structure information?**
@@ -380,11 +380,11 @@ For various models of keyword-based IR, vector model is explained and used in pa
 Weights are calculated as:
 
 - $w_i = tf_i(d)*idf_i$
-- $tf_i(d)$ is the term frequency of the i’th keyword in document.
+- $tf_i(d)$ is the term frequency of the i'th keyword in document.
     - Number of occurences of the term in document
-- $idf_i$ is the inverse frequency of the i’th term in the document collection.
+- $idf_i$ is the inverse frequency of the i'th term in the document collection.
     - $idf_i = log_2(\frac{n}{df_i})$
-    - $df_i$ is the total number of documents containing the ith term.
+    - $df_i$ is the total number of documents containing the i'th term.
     - n is the size of the document collection
 
 Basically, the importance of a term is judged by how often it is found in the document and how discriminating the term is. Which means, the terms that are less frequent in the whole collection has more importance. 
@@ -468,7 +468,7 @@ For future work, they aim to improve the approach by performing more in-depth fe
 
 ### [Best Practices for Automated Traceability](https://ieeexplore.ieee.org/document/4249808)
 
-*J Cleland-Huang - B Berenbach - S Clark - R Settimi - E Romanova, IEEE C*omputer journal, volume 40, 2007
+*J Cleland-Huang - B Berenbach - S Clark - R Settimi - E Romanova*, IEEE Computer journal, volume 40, 2007
 
 The paper starts with discussing that traditionally, trace links are stored in spreadsheets, text files, databases, or requirements management (RM) tools, and such links tend to deteriorate during the life-time of a project. They suggest that these manual traces are often created in an ad-hoc fashion and tend to be inconsistent and incomplete.  
 

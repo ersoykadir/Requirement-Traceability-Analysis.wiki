@@ -30,4 +30,4 @@ Setting up milestones and estimating the progress.
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Initial Research - Traceability | Kadir Ersoy, Ecenur Sezer | 04/03 @ [23.59] |[Issue #5](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/5)|
-| 2 | Setting Milestones |  Ecenur Sezer | 04/03 @ [23.59] |[Issue #6]|
+| 2 | Setting Milestones |  Ecenur Sezer | 04/03 @ [23.59] |[Issue #6](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/6)|

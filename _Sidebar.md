@@ -18,6 +18,7 @@
 
 - [Meeting 1 - 27.02.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-1---27.02.2023)
 - [Meeting 2 - 06.03.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-2-06.03.2023)
+- [Meeting 3 - 13.03.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-3---13.03.2023)
 
 </details>
 

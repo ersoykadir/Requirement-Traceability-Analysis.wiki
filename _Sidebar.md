@@ -26,3 +26,5 @@
 ## [Glossary](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Glossary)
 
 ## [Similar Researches](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Similar-Researches)
+
+## [Observations and Linkages of Software Artifacts on Open Source Projects](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Observations-and-Linkages-of-Software-Artifacts-on-Open-Source-Projects)

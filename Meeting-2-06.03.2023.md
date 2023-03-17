@@ -46,10 +46,10 @@
 
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
-| 1 | Document and save datasets from papers |  | 12/03 @ [23.59] | |
+| 1 | Document and save datasets from papers |  | 12/03 @ [23.59] | [Issue #8](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/8) |
 | 2 | Extend glossary |  | 12/03 @ [23.59] | [Issue #7](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/7) |
 | 3 | Update Milestones | Ecenur Sezer | 12/03 @ [23.59] |[Issue #6](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/6) |
-| 4 | Inspect/Look into open repos |  | 12/03 @ [23.59] | |
+| 4 | Inspect/Look into open repos |  | 12/03 @ [23.59] | [Issue #8](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/8) |
 
 
 

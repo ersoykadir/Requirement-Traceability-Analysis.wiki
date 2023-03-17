@@ -88,3 +88,5 @@ We had discussed some tools that might be helpful to us on nlp and info retrieva
     - Sentence Transformers can be directly used to avoid this.
     - ![image](https://user-images.githubusercontent.com/49765256/224580748-03bc2eff-7f3f-48b6-b2bf-f69ea267f6aa.png)
     - ![image](https://user-images.githubusercontent.com/49765256/224580764-6cf9a8c7-9773-410b-afcb-4156648b4a1f.png)
+### Datasets
+A [dataset](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PDDZ4Q) that I have seen used in the evaluation phase of papers we reviewed. Documented and saved for future use. 

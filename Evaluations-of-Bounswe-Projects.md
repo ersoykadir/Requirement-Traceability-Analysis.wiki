@@ -137,8 +137,111 @@ _Notes: Some issues include keywords, however, no semantic relation. Some PRs do
 
 #### 2 -  _The system shall support **annotating** with text, images and URI_
 
+Issue #22 
+
+Title: Document System-Annotation Requirements
+
+Description: Sub-topic annotation of System Requirements shall be identified from the project description. A draft for these requirements will be documented on the Requirements page
+Some notes:
+Support annotating with text
+Support annotating with image
+Should support for any type of content (except for profiles)
+If the text is a URI, served as a hyperlink and creates an external link to other resources. (as a hyperlink)
+
+Time of completion: 47 hrs 15 min
+Issue #353
+
+Title: Understand annotation database
+
+Description: We need to figure out how to implement an annotation database, compliant with: https://www.w3.org/TR/annotation-protocol/ .
+
+Time of completion: 3 days 10 min
+
+--------
 
 
+Issue #401 
+
+Title:[Frontend]: Annotation 
+
+Description: Adding annotations to resources page. Created annotation shall follow W3C standard.
+
+Time of completion: 50 hrs 48 min
+
+
+------
+Issue #404
+
+Title:[Mobile]: Annotation 
+
+Description:Annotation support for text resources should be implemented according to the W3C standards summerized here.
+
+Time of completion: 24 days 15 min
+
+----------
+PR #405
+
+Title: Create annotation model and endpoints
+
+Description: create annotation models (annotation, body, target and selector)
+
+Commit Message: add get annotation endpoint
+
+--------
+PR #410
+
+Title: add resource to annotation model ; add update and delete annotation endpoints
+
+Description: added resource to annotation model
+added update and delete annotation endpoints
+
+
+------
+
+PR #413
+
+Title: update annotation model
+
+Description: Updated annotation model
+Adjusted return of get functions, annotation related
+
+Commit Message:add url parsing for annotation creator id's
+
+--------
+
+ISSUE #448
+
+Title: Annotation Microservice
+
+Description: We will separate our annotation service from our backend, setting it on a different machine and using a DB reserved only for annotations. This is done purely for the sake of complying with W3C annotation standards.
+
+Time of completion: 5 hrs 23 min
+
+Issue PR: #449
+
+Title: annotation microservice set-up, mostly copied from original app
+
+Description: Moved the annotation endpoints that are created before, from our backend to a small microservice, which will be runned on another machine.
+
+Commit Message: annotation microservice set-up
+
+------------
+
+Overall:
+
+Completed
+
+5 Issues, 4 PRs
+
+35 days 10 hrs 10 min
+
+_Notes: One issue took way too much effort. Made the requirement completion late. Some keyword matches do not help the requirement. For example: The system shall allow a follower of a user to see the following features of a profile: achievements, monitoring, interests, knowledge, bio, notes, annotations, and activities. Semantic meaning needed._
+
+----------
+
+With the keyword search first, semantic relation second technique, most of the requirements were followed. The findings include functional requirements mostly completed. However, non-functional requirements have 8 uncompleted. Out of 119 requirements, 99 of them were completed. **Project completion: 83%**
+
+_Source: [BUcademy Repository](https://github.com/bounswe/bounswe2022group3)_
 
 
 

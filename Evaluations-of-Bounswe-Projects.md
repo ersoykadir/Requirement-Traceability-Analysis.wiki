@@ -11,7 +11,7 @@ Some requirement pairs have the same keywords and semantically have the same mea
 _Examples:_
 
 * 1.1.1.1.Users shall be able to register using a **valid and unique email** address, a username, and a password as defined in the security section
-* 3.2.1. **Emails **shall be **valid and unique**.
+* 3.2.1. **Emails** shall be **valid and unique**.
 
 ---
 
@@ -57,11 +57,11 @@ The following requirements have the same keywords and it is arguable they don't 
 
 Issue #295
 
-Title: BUcademy needs a home and **search **course page. 
+Title: BUcademy needs a home and **search** course page. 
 
 Description:
-BUcademy needs a home and **search **course page.
- Create a **search **page
+BUcademy needs a home and **search** course page.
+ Create a **search** page
 
 Time of completion : 22 hrs 52 min
 
@@ -139,21 +139,21 @@ _Notes: Some issues include keywords, however, no semantic relation. Some PRs do
 
 Issue #22 
 
-Title: Document System-Annotation Requirements
+Title: Document System-**Annotation** Requirements
 
-Description: Sub-topic annotation of System Requirements shall be identified from the project description. A draft for these requirements will be documented on the Requirements page
+Description: Sub-topic **annotation** of System Requirements shall be identified from the project description. A draft for these requirements will be documented on the Requirements page
 Some notes:
-Support annotating with text
-Support annotating with image
+Support **annotating** with text
+Support **annotating** with image
 Should support for any type of content (except for profiles)
 If the text is a URI, served as a hyperlink and creates an external link to other resources. (as a hyperlink)
 
 Time of completion: 47 hrs 15 min
 Issue #353
 
-Title: Understand annotation database
+Title: Understand **annotation** database
 
-Description: We need to figure out how to implement an annotation database, compliant with: https://www.w3.org/TR/annotation-protocol/ .
+Description: We need to figure out how to implement an **annotation** database, compliant with: https://www.w3.org/TR/annotation-protocol/ .
 
 Time of completion: 3 days 10 min
 
@@ -162,9 +162,9 @@ Time of completion: 3 days 10 min
 
 Issue #401 
 
-Title:[Frontend]: Annotation 
+Title:[Frontend]: **Annotation** 
 
-Description: Adding annotations to resources page. Created annotation shall follow W3C standard.
+Description: Adding **annotations** to resources page. Created **annotation** shall follow W3C standard.
 
 Time of completion: 50 hrs 48 min
 
@@ -172,58 +172,58 @@ Time of completion: 50 hrs 48 min
 ------
 Issue #404
 
-Title:[Mobile]: Annotation 
+Title:[Mobile]: **Annotation** 
 
-Description:Annotation support for text resources should be implemented according to the W3C standards summerized here.
+Description: **Annotation** support for text resources should be implemented according to the W3C standards summerized here.
 
 Time of completion: 24 days 15 min
 
 ----------
 PR #405
 
-Title: Create annotation model and endpoints
+Title: Create **annotation** model and endpoints
 
-Description: create annotation models (annotation, body, target and selector)
+Description: create **annotation** models (annotation, body, target and selector)
 
-Commit Message: add get annotation endpoint
+Commit Message: add get **annotation** endpoint
 
 --------
 PR #410
 
-Title: add resource to annotation model ; add update and delete annotation endpoints
+Title: add resource to **annotation** model ; add update and delete **annotation** endpoints
 
-Description: added resource to annotation model
-added update and delete annotation endpoints
+Description: added resource to **annotation** model
+added update and delete **annotation** endpoints
 
 
 ------
 
 PR #413
 
-Title: update annotation model
+Title: update **annotation** model
 
-Description: Updated annotation model
-Adjusted return of get functions, annotation related
+Description: Updated **annotation** model
+Adjusted return of get functions, **annotation** related
 
-Commit Message:add url parsing for annotation creator id's
+Commit Message:add url parsing for **annotation** creator id's
 
 --------
 
 ISSUE #448
 
-Title: Annotation Microservice
+Title: **Annotation** Microservice
 
-Description: We will separate our annotation service from our backend, setting it on a different machine and using a DB reserved only for annotations. This is done purely for the sake of complying with W3C annotation standards.
+Description: We will separate our annotation service from our backend, setting it on a different machine and using a DB reserved only for **annotations**. This is done purely for the sake of complying with W3C **annotation** standards.
 
 Time of completion: 5 hrs 23 min
 
 Issue PR: #449
 
-Title: annotation microservice set-up, mostly copied from original app
+Title: **annotation** microservice set-up, mostly copied from original app
 
-Description: Moved the annotation endpoints that are created before, from our backend to a small microservice, which will be runned on another machine.
+Description: Moved the **annotation** endpoints that are created before, from our backend to a small microservice, which will be runned on another machine.
 
-Commit Message: annotation microservice set-up
+Commit Message: **annotation** microservice set-up
 
 ------------
 

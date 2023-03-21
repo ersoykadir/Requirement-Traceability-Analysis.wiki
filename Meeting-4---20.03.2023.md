@@ -43,7 +43,7 @@
 
 - A hot topic discussed was "How can we detect how long it takes to implement an issue?"
   - Issue open-close times said to be not an indicative of this, we think the time taken for an issue does not reflect the time to implement.
-    - Still opening time of an issue and ttl can be valuable information.
+    - Still opening time of an issue and ttl can be valuable information. Maybe overall time of issues can be acquired and outliers can be pointed out.
   - Maybe commit times can be used to detect that?
 - Another topic was to showing the trace graph in an history fashion
   - Different trace graphs on different times, revealing the progress and changes

@@ -8,7 +8,7 @@
  **Location:** 
   Boun BM
 
- **Duration:** 14.00 - 
+ **Duration:** 14.00 - 15.00
 
 ## Agenda
 1. Evaluation of Bounswe Projects 
@@ -49,6 +49,11 @@
   - Different trace graphs on different times, revealing the progress and changes
 - A real-time helper for issue-writing, providing suggestions on related requirements and related issues is discussed
   - For now, this is not the main focus of our project. Maybe later on it can be reviewed.
+- An extra meeting has conducted with a fellow researcher, Binnur Görer.
+  - Binnur had a research on requirement elicitation training. We talked about our project and she presented hers.
+  - Through the exchange of ideas, one point stand out the most, 
+    - What is the ground truth for our project, how do we evaluate our results, like on graph creation, how do we know if we acquired a proper one? 
+    - Maybe this should be discussed on the next meeting.
 
 ## Action Items 
 

@@ -15,7 +15,7 @@
 
 ## Discussion 
 - We have gone over our findings on analyzing Bounswe repos from traceability perspective.
-  - Most of the things discussed can be found on this [wiki page](). 
+  - Most of the things discussed can be found on this [wiki page](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Evaluations-of-Bounswe-Projects). 
 - We think that providing a graph of traces would help on analyzing the repo.
 - We expect graph to show:
   - Traces between software artifacts(requirements, issues, PRs, code), each artifact as a node on the graph

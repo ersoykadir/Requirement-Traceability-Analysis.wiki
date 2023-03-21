@@ -14,6 +14,41 @@
 1. Evaluation of Bounswe Projects 
 
 ## Discussion 
+- We have gone over our findings on analyzing Bounswe repos from traceability perspective.
+  - Most of the things discussed can be found on this [wiki page](). 
+- We think that providing a graph of traces would help on analyzing the repo.
+- We expect graph to show:
+  - Traces between software artifacts(requirements, issues, PRs, code), each artifact as a node on the graph
+  - Some property on each node like, 
+    - Requirements - Vagueness, number of connected nodes 
+    - Issue - title, description, open/closed, number of comments()
+    - PR - title, description, merged or not
+    - Commit - commit message, code changed in that commit
+    - The properties can be extended later
+  - Links between nodes with different types,
+    - Similarity link
+    - Dependency link
+    - Implemented by link
+
+- We expect graph to reveal:
+  - Lifetime of a requirement
+  - Relation of software artifacts with each other, ones on the same level like req-req or different level like req to issue
+    - Like a req having lots of issues connected, revealing a complex requirement or a bad requirement
+    - Duplicate requirements, pointing to same issues
+  - Completeness of the project requirements
+  - Info like problematic parts of the project from the topology of the graphs, with comparison of graphs as well
+  - Do better requirements have different trace than problematic ones
+  - Information from connectedness of the graph 
+    - A fully disconnected cluster of nodes, like issues that does not point to any requirements
+
+- A hot topic discussed was "How can we detect how long it takes to implement an issue?"
+  - Issue open-close times said to be not an indicative of this, we think the time taken for an issue does not reflect the time to implement.
+    - Still opening time of an issue and ttl can be valuable information.
+  - Maybe commit times can be used to detect that?
+- Another topic was to showing the trace graph in an history fashion
+  - Different trace graphs on different times, revealing the progress and changes
+- A real-time helper for issue-writing, providing suggestions on related requirements and related issues is discussed
+  - For now, this is not the main focus of our project. Maybe later on it can be reviewed.
 
 ## Action Items 
 

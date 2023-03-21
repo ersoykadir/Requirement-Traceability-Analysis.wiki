@@ -243,5 +243,113 @@ With the keyword search first, semantic relation second technique, most of the r
 
 _Source: [BUcademy Repository](https://github.com/bounswe/bounswe2022group3)_
 
+## [Learnify](https://github.com/bounswe/bounswe2022group2/wiki)
 
+The purpose was to understand to what extend we can apply tracing and what can be the useful situations for it.
+Looking at the requirements, issues and PRs, analyzing them, I have acquired some key points:
+- How many requirements have finished?
+  - Out of 122 requirements / 48 functional - 6 nonfunctional requirements were missing
+  - 0.44
+  - Beware that this is ballpark, some of the requirements that was fulfilled, might have been misinterpreted.
+- What are the relations between requirements?
+  - Dependency
+    - • 1.1.2.1. Users shall have a profile page.
+    - • 1.1.2.3. Users shall be able to display their full name on their profile pages.
+  - Are they overlapping? Duplicate?
+    - There were not any obvious duplicate or overlapping requirements, for a brief examination.
+  - Is one contradicts with other?
+    - There were not any contradicting requirements as well, again w.r.t. a brief examination.
+- The cardinality relation between requirements and issues,
+  - How many issues this requirement points to? If a lot, is it overengineered or duplicate issues? Also the requirement might not be good, has multiple functionalities covered?
+    - Usually an issue points to one requirement rarely on two requirements.
+  - How many requirements this issue points to? Accomplished too many things at once?
+    - A requirement is generally accomplished by multiple issues
+      - This is mostly due to Mobile, Front, Backend separation also due to testing issues
 
+- Some of the requirements have keywords that are already in glossary, which would extend their meaning and improve their description.
+  - Showing keyword descriptions with requirements would help developers to avoid missing critical points.
+    - 1.1.1.1. Signup
+    - 1.1.1.1.1. Guests shall enter an unused username, an unregistered email address, and a strong password to signup.
+    - • **Strong password:** *A password whose length is at least 8 and which contains at least one number, one upper and one lower case letter.*
+
+- Revisions on requirements page shows a lot of change,
+  - What has been removed, decided not to be implemented, what has been added later on, with respect to customer request
+    - While editing, showing dependencies of requirements might be helpful.
+    - Old dependencies might shown to user, to avoid deletion of a requirement due to a mistake.
+
+- From requirement 1.1.1.6, settings screen is expected to have change password option on requirements. Forgotten to be implemented.
+  - During the weekly meeting, we have talked on this, pointed out that this requirement is already problematic with providing a interface related detail. Still the confusion on implementation is valuable.
+  - There exists both change password screen(530)[https://github.com/bounswe/bounswe2022group2/issues/530] and setting screen issues(758)[https://github.com/bounswe/bounswe2022group2/issues/758].
+  - Supposing a helper tool that points out related requirements for an issue, I would expect both of them to get this requirement as a recommendation.
+    - Change password screen issue implements a different requirement which does not exist in requirements,
+      - While showing related requirements, we might pose a suggestion of adding new requirement if necessary,
+        - Since randomly adding new requirements might be dangerous, this would need a system of approval
+    - Setting screen issue totally forgets about change password, this recommendation would help to avoid that.
+  - So, helping on writing issues, pointing out related requirements and issues might be helpful,
+    - to not forget requirements, to not duplicate issues
+    - to improve requirements, or add new ones
+      - Many things get implemented with no requirements
+      - Many requirements get changed during the implementation process
+
+- Overall time to finish issues might be showcased, outliers might be shown to analyze.
+
+- Which requirements have which related issues and PRs
+    - Which of them are closed, which of them are currently open
+    - Bug issues and test issues might be categorized and shown differently
+    - Which requirement a bug is related to, which issues that requirement has been implemented on,
+        - Improving the comprehension of possible causes of bug.
+
+- Many issues about **************commenting************** which has no requirement
+- Some words are used in different contexts, leading to a confusion
+  - Both forum discussion **posts** and learning space **posts** use same word for different components in requirements!!
+
+- Which issues do the requirements point to? I have picked a cluster of requirements to trace.
+Profile page requiremens:
+
+Requirement \
+<issue#><pr#> issue title
+
+> `• 1.1.2.1. Users shall have a profile page. `\
+771 - **Frontend: Implementation Of Profile Page - Generic issue to gather all issues within profile page context** \
+778, 789 - **Frontend: profile page initial layout creation - Static Layout of profile page** \
+397, 400 **- Mobile: Implementing Static Profile Screen** \
+`UnitTest` 403, 404 **- Mobile: Writing Tests of the Profile Screen** \
+775, 783 **- Mobile: My Profile Screen Update** \
+844, 850 - **Frontend: Make profile links unique and accessible through ls's** \
+>
+
+> `• 1.1.2.2. Users shall be able to edit their profile page. `\
+797,820 - **Implementation of profile page for the backend - Edit endpoints for bio and pp is added, also getter for user info(learningspaces related to the user is returned as well, for profile page showcase but not mentioned in reqs)** \
+837, 841, 843 - **Frontend: Backend connection for Bio and PP component** \
+`Bug` 877, 879 - **Frontend: Profile Page Edit Functionality Modification** \
+> 
+
+> `• 1.1.2.3. Users shall be able to display their full name on their profile pages. `\
+836, 838 - **Frontend: Profile Page User Name Component** \
+> 
+
+> `• 1.1.2.4. Users shall have a profile picture. `\
+795, 800 - **Frontend: Creating Profile Picture Component - Static pp component** \
+> 
+
+> `• 1.1.2.5. Users shall be able to change their profile picture. `\
+837, 841, 843 - **Frontend: Backend connection for Bio and PP component - Bio and pp is editable ** \
+`UnitTest` 929, 928 - **Frontent: Unit tests for AboutUser and ProfilePhoto components** \
+> 
+
+> `• 1.1.2.6. Users shall have a bio in their profile pages. `\
+824, 835 - **Frontend: About-Bio Component in Profile Page**
+837, 841, 843 - **Frontend: Backend connection for Bio and PP component - Bio and pp is editable** \
+`UnitTest` 929, 928 - **Frontent: Unit tests for AboutUser and ProfilePhoto components** \
+> 
+
+> `• 1.1.2.7. Users shall have a "My Events" section on their profile pages. `\
+• 1.1.2.8. Users shall be able to determine their profile page visibility as public or private. \
+• 1.1.2.9. Followers, Follows, My Events, Interest Areas, Achievements, Progress, Notes, and Annotations sections shall be hidden on private profiles. \
+******************************NOT IMPLEMENTED******************************
+> 
+
+> No req but related issues: \
+851, 854 - **Frontend: Participated Learning Spaces Component and Back-end connection for this component** \
+`UnitTest` 898, 899 - **Frontend: Unit Tests for the Profile Page Participated LS's Component** \
+>

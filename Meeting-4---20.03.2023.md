@@ -59,4 +59,4 @@
 
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
-| 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] |#link|
+| 1 | Evaluation of Bounswe Repos - Traceability Graph | Kadir Ersoy, Ecenur Sezer | 26/03 @ [23.59] | [Issue #10](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/10)|

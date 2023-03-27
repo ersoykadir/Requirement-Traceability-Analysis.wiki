@@ -12,6 +12,7 @@
 
 ## Agenda
 1. Evaluating the traceability graphs.   
+2. Review Midterm Report
    
 
 ## Action Items 

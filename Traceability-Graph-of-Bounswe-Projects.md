@@ -33,4 +33,24 @@ The Bounswe projects [Learnify](https://github.com/bounswe/bounswe2022group2) an
  Keyword search is leading to some artifacts having similarity links. Do you think this is good or bad?
 
  
+### [Learnify](https://github.com/bounswe/bounswe2022group2)
 
+ [Here](https://lucid.app/lucidchart/411bc836-042a-4d97-aa69-476bd3d4381a/edit?viewport_loc=-1264%2C-1355%2C13661%2C6174%2C0_0&invitationId=inv_083633ff-2075-42f7-bead-4bc926bdf08e) is the link for Lucidchart UML diagram.
+
+![Requirement Tracing Chart](https://user-images.githubusercontent.com/49765256/228355862-a4595e78-7f49-40a3-8473-e04e4809f1c0.png)
+
+#### Notes
+
+- How will documentation issues and milestone issues be handled?
+  - Is it a problem if they connect to too many requirements?
+    - Discussed as not, connecting to many requirements also provides an information.
+- For the artifacts in the graph, I tend to unsee the requirements and milestones related documentation issues.
+- We can use help of nlp tools in our search
+    - We can get rid of buzz words like “users, shall, have“ and pick verb and object etc.
+- For the first time, my strategy is:
+    - search with a keyword
+        - github seems to search on title, description and comments
+        - on multiple words, it searches issues containing both of them, order is unimportant
+    - Connect all issues with searched keyword matching
+- Similarity coeff must be a property of the links,
+    - We can show weak links so that the need for new or edited requirements will shown

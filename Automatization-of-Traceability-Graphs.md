@@ -40,7 +40,7 @@ While the summa is not flexible for pipelines, MonkeyLearn is not affordable, ev
 
 ---------
 
-Out of these 6, 4 libraries are a candidate for keyword extraction. To see the difference between them, the entire requirement specification document of BUcademy has been tested with each of them. Down below the results are accessible. The first observation shows that YAKE has significant findings on general of the requirement NL texts.
+Out of these 6, 4 libraries are a candidate for keyword extraction. To see the difference between them, the entire requirement specification document of [BUcademy](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) has been tested with each of them. Down below the results are accessible. The first observation shows that YAKE has significant findings on general of the requirement NL texts.
 
 
 

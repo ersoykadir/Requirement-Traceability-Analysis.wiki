@@ -27,4 +27,4 @@
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Research Keyword Detection | Ecenur Sezer, Kadir Ersoy | 03/04 @ [23.59] |[Issue #11](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/11)|
-| 2 | Create data structures for traceability graph | Ecenur Sezer, Kadir Ersoy |[Issue #12](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/12)|
+| 2 | Create data structures for traceability graph | Ecenur Sezer, Kadir Ersoy | TBD |[Issue #12](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/12)|

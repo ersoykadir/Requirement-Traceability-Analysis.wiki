@@ -38,11 +38,8 @@ RAKE has given useful phrases when stopwords are added to the library. In this w
 While the summa is not flexible for pipelines, MonkeyLearn is not affordable, even though it has useful results.
 
 
----------
 
 Out of these 6, 4 libraries are a candidate for keyword extraction. To see the difference between them, the entire requirement specification document of [BUcademy](https://github.com/bounswe/bounswe2022group3/wiki/Requirements) has been tested with each of them. Down below the results are accessible. The first observation shows that YAKE has significant findings on general of the requirement NL texts.
-
-
 
 [Extraction_rake.txt](https://github.com/ersoykadir/Requirement-Traceability-Analysis/files/11122773/Extraction_rake.txt)
 
@@ -52,4 +49,44 @@ Out of these 6, 4 libraries are a candidate for keyword extraction. To see the d
 
 [Extraction_yake.txt](https://github.com/ersoykadir/Requirement-Traceability-Analysis/files/11122779/Extraction_yake.txt)
 
- 
+---------
+
+### Graph and Nodes
+
+To be able to build a graph from the software artifacts, having software artifacts as nodes and traces as edges, we need to,
+- Acquire raw data of software artifacts,
+- Parse them into node structures,
+- Build links between artifact nodes
+
+#### Acquiring data
+
+Since we are working with bounswe repos, all necessary data are available on github. 
+- Requirements were recorded on github wiki pages and taken manually. 
+- Issues, pull requests and commits are also stored in github since the project development and management were handled with github and obtained from github API.
+
+Because of the ease of use, we have utilized github graphQL API instead of classic REST API. Especially graphQL letting us to define which fields to get from the API in a structured fashion is very useful in our case.
+
+Current data fields used for:
+- Issue: \<url\> \<title\> \<number\> \<body\> \<createdAt\> \<closedAt\> \<state\> \<milestone\> \<comments\>
+- Pull Request: \<url\> \<title\> \<number\> \<body\> \<createdAt\> \<closedAt\> \<state\> \<milestone\> \<comments\> \<commits\>
+- Commit: \<oid\> \<message\> \<url\> \<committedDate\>
+
+#### Parsing data
+
+With the use of graphQL, parsing becomes just reading the structured data and creating necessary nodes. Node classes.
+
+#### Building trace links
+
+We have combined keyword extractor and parsing results.
+
+After parsing, we created node objects with id and text fields. So we used keyword extractor on text field of requirement nodes. After acquiring a list of keywords for the requirement, we searched each on the existing issues using regex, saving the issue nodes that have matching keywords to a set.
+
+At first, we just merged the sets of found issue nodes for each keyword, resulting in the related issues for a requirement.
+- But this seems to have a lot of noise!
+
+We aimed to decrease the noise by the candidate multiple keyword check system, described before. We chose the threshold for the length of matched issues list as 10. We decided to prune the keywords that have more than 10 matching issues. The pruning is done by traversing the matching issues and removing the issues that match only that frequent keyword.
+- This did provided an improvement on the noise problem.
+
+Still some of the requirements that have weird keywords extracted get problematic matchings. Keyword extraction being successful seems very critical. We tried increasing the depth of pruning on keywords that have matches more than 20 by forcing those issues to have at least 2 other keywords existing.
+- Still noisy.
+

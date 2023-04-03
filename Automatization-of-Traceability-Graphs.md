@@ -66,14 +66,14 @@ Since we are working with bounswe repos, all necessary data are available on git
 
 Because of the ease of use, we have utilized github graphQL API instead of classic REST API. Especially graphQL letting us to define which fields to get from the API in a structured fashion is very useful in our case.
 
-Current data fields used for:
+Current data fields used:
 - Issue: \<url\> \<title\> \<number\> \<body\> \<createdAt\> \<closedAt\> \<state\> \<milestone\> \<comments\>
 - Pull Request: \<url\> \<title\> \<number\> \<body\> \<createdAt\> \<closedAt\> \<state\> \<milestone\> \<comments\> \<commits\>
 - Commit: \<oid\> \<message\> \<url\> \<committedDate\>
 
 #### Parsing data
 
-With the use of graphQL, parsing becomes just reading the structured data and creating necessary nodes. Node classes.
+With the use of graphQL, parsing becomes just reading the structured data and creating necessary nodes. We have a parent node class that has id, text and traces fields. Other than that, each child class, issue, pr, commit and requirement, have pretty much the same structure to their graphQL queries. Text field is used for gathering all text related content for a node in a single field, to simply be able to search among nodes easily. For example, issue title, body and comments are concatenated and stored under text field.
 
 #### Building trace links
 

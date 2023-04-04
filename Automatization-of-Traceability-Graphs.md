@@ -90,3 +90,11 @@ We aimed to decrease the noise by the candidate multiple keyword check system, d
 Still some of the requirements that have weird keywords extracted get problematic matchings. Keyword extraction being successful seems very critical. We tried increasing the depth of pruning on keywords that have matches more than 20 by forcing those issues to have at least 2 other keywords existing.
 - Still noisy.
 
+#### Results
+For now, we produce a textual results for trace links.
+First line consists of the `requirement number` and `requirement itself`.
+Next line, the **dictionary** of **extracted keywords** and the **number of issues that are matched** with them.
+The rest of the lines are the issues that are matched with this requirement, containing `issue number` and `issue title`
+![image](https://user-images.githubusercontent.com/49765256/229908595-153b26a9-edc9-4455-a275-3453bc7b6436.png)
+
+Results of first trials can be seen in repo under [trace results](https://github.com/ersoykadir/Requirement-Traceability-Analysis/tree/main/traceResults/week6).

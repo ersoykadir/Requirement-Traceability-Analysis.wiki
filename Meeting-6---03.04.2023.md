@@ -25,6 +25,7 @@
       - We discussed that this behaviour is normal and expected from requirements that come under same headers.
   - This can be tested to check if it improves the trace production, it can be added as an option rather than forcing user to use this method.
 - The keyword search for trace link building can be improved with dependency parsing.
+  - Current trace links are a bit noisy, some due to bad keyword picks and some due to not relating the keywords and just plain searching.
   - It is discussed that if we find verb and object of a requirement, we can search them together, reducing the irrelevant findings.
     - For example, when `delete notes` is searched, if we search them separately, delete and notes gets a lot of matches that are not related to deleting notes, but deleting something or something related to notes.
 - Another improvement for keyword search might be to separate stop word lists between english and domain specific.

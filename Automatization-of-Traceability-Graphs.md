@@ -73,7 +73,7 @@ Current data fields used:
 
 #### Parsing data
 
-With the use of graphQL, parsing becomes just reading the structured data and creating necessary nodes. We have a parent node class that has id, text and traces fields. Other than that, each child class, issue, pr, commit and requirement, have pretty much the same structure to their graphQL queries. Text field is used for gathering all text related content for a node in a single field, to simply be able to search among nodes easily. For example, issue title, body and comments are concatenated and stored under text field.
+With the use of graphQL, parsing becomes just reading the structured data and creating necessary nodes. We have a parent node class that has `id`, `text` and `traces` fields. Other than that, each child class(issue, pr, commit and requirement) have pretty much the same structure to their graphQL queries. Text field is used for gathering all text related content for a node in a single field, to simply be able to search among nodes easily. For example, title, body and comments of issues are concatenated and stored under the text field.
 
 #### Building trace links
 

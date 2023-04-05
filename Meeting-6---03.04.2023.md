@@ -43,6 +43,6 @@
 
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
-| 13 | Keyword search improvement with dependency parsing |  | DD/MM @ [Time] |#link|
+| 13 | Keyword search improvement with dependency parsing |  | 10/04 @ [23.59] |[#ISSUE 13](https://github.com/ersoykadir/Requirement-Traceability-Analysis/issues/13)|
 | 14 | Midterm report |  | DD/MM @ [Time] |#link|
 |  | Meeting with Yusuf Erdem Nacar, neo4j introduction |  | DD/MM @ [Time] |#link|

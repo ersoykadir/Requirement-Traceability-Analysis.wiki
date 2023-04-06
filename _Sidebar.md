@@ -35,3 +35,5 @@
 ## [Evaluations of Bounswe Projects](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Evaluations-of-Bounswe-Projects)
 
 ## [Traceability Graphs of Bounswe Projects](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Traceability-Graph-of-Bounswe-Projects)
+
+## [Automatization Traceability Graphs](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Automatization-of-Traceability-Graphs)

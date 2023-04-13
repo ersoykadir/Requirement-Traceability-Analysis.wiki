@@ -38,4 +38,7 @@
 ## Action Items 
 
 | # | Details | Assignee(s) | Due | Issue |
-|:-:|:--------|:-----------:|:---:|-- |
+|:-:|Trace search improvement: Dependency parsing/PoS tagging|:-----------:|:---:|-- |
+|:-:|Trace search improvement: Requirements tree hierarchy|:-----------:|:---:|-- |
+|:-:|Learn neo4j(Meeting with Nacar)|:-----------:|:---:|-- |
+|:-:|Visualize Trace Results with neo4j|:-----------:|:---:|-- |

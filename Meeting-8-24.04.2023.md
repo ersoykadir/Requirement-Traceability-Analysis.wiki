@@ -6,9 +6,9 @@
 24/04/2023
 
  **Location:** 
-  ~
+  Zoom
 
- **Duration:** 14.00 - 
+ **Duration:** 14.00 - 15:00
 
 ## Agenda
 1. Dependency parsed trace results.

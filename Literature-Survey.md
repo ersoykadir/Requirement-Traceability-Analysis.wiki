@@ -500,5 +500,89 @@ The paper defines several categories for best practices in automated traceabilit
 _Evaluation by the reader: Most of the traceability papers I have read mentions the need for traceability in safety-critical systems. In this paper, there is also a mention to that issue and they extend this fact by providing that organizations building safety-critical systems are often legally required to demonstrate that all parts of the code trace back to valid requirements. Seems interesting. Other than that, paper provides best practices for developers and stakeholders to improve automated traceability._
 
 
+### [TransFeatEx: a NLP pipeline for feature extraction](https://ceur-ws.org/Vol-3378/PT-paper1.pdf)
+
+*Agustí Gállego, Quim Motger, Xavier Franch and Jordi Marco*
+
+This paper describes a tool called TransFeatEx that automatically extracts app features from text documents related to apps. The tool uses consolidated syntactic and semantic feature extraction techniques, along with a pre-trained RoBERTa-based model, to identify and extract potential app features. The spacy library has a POS-tagging and Dep Links Producing interface using the RoBERTa model.
+
+The application is deployed in the form of a web service accessible through an API with two basic user requests. The goal of this design is to allow easy integration of the pipeline with third-party software systems, as well as to facilitate playground and experimentation. The application has a REST API to handle requests, and the feature extraction model is used on the NLP Layer.
+The NLP layer is composed of two sub-pipelines:
+* Transformer-based pipeline: the tool uses a RoBERTa-based pre-trained instance to process the text and annotate its different elements with syntactic features.
+* Semantic and syntactic analyser: the enriched textual data resulting from the previous step is analysed to identify potential features based on syntactic and semantic cues. 
+
+Transformer-based pipeline:
+1. RoBERTa-based model: the language model’s core component powering subsequent
+ML-based pipes. We use this model as a pre-trained checkpoint with state-of-the-art
+accuracy evaluation metrics in syntactic tasks (e.g., POS tagging, dependency parsing)
+2. PoS Tagger: it labels each word with its corresponding grammatical category.
+3. Sentence boundary disambiguator: custom pipe that splits the text in sentences.
+4. Dependency parser: the model infers the syntactic dependencies between the different
+words and includes this information in the data.
+5. Lemmatizer: each word is annotated with its lemma (that is, the base form of the word).
+
+Results of the pipeline serve as input for the semantic and syntactic analyser, where the tool uses the annotated syntactic features of the input text to identify, extract and clean the noun phrases that could potentially be mobile app features. This sub-pipeline is composed of the following: 
+
+* Sentiment analyser: a sentiment analysis component that uses a simple algorithm which assigns a polarity and subjectivity weight based on predefined word scores. 
+* Sentiment analysis filter: retrieve the subjectivity and polarity scores of the current textual data and exclude it from processing if said scores don’t fall between certain customizable threshold values (default values do not exclude any document).
+* Noun phrase selection: select all noun phrases. The tool focuses on the noun phrases as a general pattern matching most frequent feature patterns identified in literature. In this step, the algorithm currently omits those chunks whose main word is a pronoun to avoid ambiguous interpretations.
+* Noun phrase filtering: exclude all feature candidates not matching a list of relevant syntactic dependencies regarding the root element of the phrase. This step is customizable, so requests may include a list of dependencies for the tool to consider. If none is provided, based on preliminary results, the tool uses a default set, namely direct objects (dobj in spaCy), adverbial clauses (advcl), noun phrases in apposition (appos), and subjects (ROOT).
+* Stopword filtering: exclude the data items that depend on one of a specific set of irrelevant verbs. This set of verbs can be passed along the request for processing. By default, no data item is excluded in this phase.
+* Cleaning: clean all the resulting noun phrases. In this process, the tool removes any stopwords present in the potential feature (i.e. any tokens whose PoS is possessive pronouns, determiners or punctuation).
+* Normalizing: normalize the data. The remaining words in the cleaned noun phrases are reverted to its basic, lemmatized form. This is done to avoid duplicated extracted features.
+* Feature building: append the lemmatized root (if any) to the cleaned phrases.
+
+While they plan to measure accuracy, precision, recall and f-measure, they also plan to differentiate two evaluation scenarios. The first scenario aims at evaluating feature extraction of multiple documents for a single app, for which they plan to focus on recall (a more permissive approach can be used to only report matching features among different documents). The second scenario aims at evaluating feature extraction of a single document, for which they plan to focus on precision (a more restrictive approach will reduce the amount of noisy results, i.e., false positives).
+Experiment set up. We plan to conduct multiple experiments using the customizable layers of the tool pipeline as experimentation variables: sentiment analysis filtering, noun phrase selection and noun phrase filtering. For each of these filters, we will define multiple configuration settings, from more permissive to more restrictive set of criteria (as depicted above). We will use a cross-validation strategy to determine the optimal tool configuration.
+
+### [Automated Traceability between Requirements and Model-Based Design](https://ceur-ws.org/Vol-3378/PT-paper3.pdf)
+
+*Maria Bonner, Marc Zeller, Gabor Schulz, Dagmar Beyer and Mihaela Olteanu*
+
+As opposed to granular approaches, which assume easy recognizable structure, there are vector space based approaches, which assume text conversion into a vector space model, and application of a distance measure to calculate the semantic similarity between artifacts. Despite fundamental problems with these techniques, such as recognition of different words in the same contexts (synonymy) or identification of the same word for multiple purposes (polysemy), vector space methods show high applicability in practice. On the other hand, the drawback of the machine learning techniques require large, labeled datasets, which can hardly be shared outside of organizations. Additionally, there is no guarantee that an algorithm trained on one dataset will perform well on another dataset with the same structure.
+
+The goal is to propose a tool, which allows to aggregate information from different sources in a semantic data layer, and allows to generate trace links based on vector based methods between the retrieved data.
+
+Architecture of the Tool 
+The traceability recommender tool is an extension of existing Siemens tools and adds an additional semantic data layer for data aggregation and communication of heterogeneous sources. This layer allows customizing traced artifacts for better data organization by the definition of ontologies, and so the traceability information are contained in cross-domain ontologies.
+Based on the information gathered in the semantic data layer, the traceability recommender tool allows users to choose a model to represent requirements and elements from model-based design into a common vector space, to compute their similarities, e.g., using the cosine similarity measure.
+
+![image](https://user-images.githubusercontent.com/64018144/235865774-3a449995-512e-4b59-b589-f5c079e96aeb.png)
+
+The selected ontologies for a requirement text:
+![image](https://user-images.githubusercontent.com/64018144/235865879-6d07ade6-a707-40fd-a434-1bdef79bac66.png)
+
+  
+As next steps, we will generalize the existing approach, since the development of the recommender is performed on specific datasets. Moreover, we plan sophisticated empirical studies on the datasets and developed similarity algorithms. To increase support for the engineers, we will incorporate reinforcement learning approaches in the recommender tool. Hence, the recommender can self-improve based on confirmed generated traces. Moreover, we plan to implement data obfuscation methods in the data extraction process, since it is often not possible to share data between different companies. 
+
+### [Taxonomic Trace Links Recommender: Context Aware Hierarchical Classification](https://ceur-ws.org/Vol-3378/PT-paper4.pdf)
+
+*Waleed Abdeen*
+
+Traditional trace links connect the source and target artifacts using a direct link. An alternative approach is the taxonomic trace links, in which the source and target artifacts are traced through a knowledge organization structure (e.g., taxonomy or ontology). The taxonomic trace link approach has three main advantages over traditional techniques: tracing artifacts with different abstractions, better structure of artifacts used in the development process, and early establishment of trace links. In the previous studies of taxonomic trace links a flat classifier was adopted where all nodes in the taxonomy are treated as if they were on one level. On the contrary, they use a hierarchical classifier that considers the hierarchy of the taxonomy.
+
+
+![image](https://user-images.githubusercontent.com/64018144/235866576-e1278005-e165-4505-aa91-59016ea5f304.png)
+
+The main idea of the taxonomic trace links concept  is to label the traced source and target artifacts with nodes from a domain-specific taxonomy in order to trace these artifacts. In the same study, the author presented a prototype that materializes the taxonomic trace links concept. The prototype finds relevant labels for a requirement from a taxonomy. The early evaluation of the tool showed that the approach of taxonomic trace links is attractive for practitioners. 
+
+Figure above illustrates an example of taxonomic trace links in the context of the construction domain. Assuming that we want to create trace links from the requirements specifications to the design model using SB11 taxonomy, which is used to classify objects in the construction domain and contains 2074 nodes. The yellow boxes (31B, 31BJ, 31BL) are labels that we set on the requirement R1. These labels are nodes from the taxonomy, highlighted in green. Similarly, an object of the design model is labeled with 31B. In conclusion, a trace link is created between the requirement R1 and the highlighted object in the design model because both are labeled with the same node (31B).
+
+![image](https://user-images.githubusercontent.com/64018144/235866825-a403b31f-92e2-4ef7-895b-cfb281bcf5ec.png)
+
+Taxonomy and Requirement Conceptualization
+
+In this step, the domain-specific taxonomy nodes are preprocessed, by removing the stop-words from each node description. Then, labels are aggregated to achieve a hierarchical classification using the top-down approach, the description of each node in the taxonomy is brought up to the parent node. Consequently, a node description contains its own node description and the description of all its child nodes. Finally, conceptualization is performed on the taxonomy. A concept vector is created for every node using explicit semantic analysis (ESA) [9], which uses indexed Wikipedia articles as an external knowledge base to find relevant concepts for a given text by calculating TFIDF score for words. The output is conceptualized taxonomy nodes, each presented using a vector of concepts. The same process is repeated for requirement texts.
+
+Requirement Classification
+
+The outputs of the two previous steps (conceptualized taxonomy and conceptualized requirement) are taken as inputs to the requirement classification step. A similarity calculation is performed between both inputs as follows:
+
+𝑠𝑐𝑜𝑟𝑒 = 𝑐𝑜𝑠(𝜑𝑥(𝑙𝑖), 𝜑𝑥(𝑟)) 
+
+where 𝜑𝑥 is the ESA representation of a text, 𝑟 is the aggregated requirement text, and (𝑙𝑖) is node 𝑖 in the taxonomy. The similarity score is normalized in the range 0-1. Finally, in label selection, we choose not to report the top labels at each level but rather we chose to select the top labels from all nodes. The reason behind this decision is that they are interested in recommending the most relevant label at the deepest level, which represents the most concrete label. The output of the tool is the top K recommended labels to classify the requirement entered by the user. 
+
+![image](https://user-images.githubusercontent.com/64018144/235867317-066fed2f-a88b-487c-b55e-7f5991eb64ac.png)
+
 
 

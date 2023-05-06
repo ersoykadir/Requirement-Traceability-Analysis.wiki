@@ -18,7 +18,9 @@
 6. Newly additions to literature survey.
    
 ## Discussion
-
+- Traces look hard to comprehend, lots of trace edges and not organized
+- improve dependency parsing with conjunction links
+- what is recall and precision
 
 ## Action Items 
 

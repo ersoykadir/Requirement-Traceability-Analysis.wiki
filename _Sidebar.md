@@ -24,8 +24,8 @@
 - [Meeting 6 - 03.04.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-6---03.04.2023)
 - [Meeting 7 - 10.04.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-7---10.04.2023)
 - [Neo4j Meeting - 17.04.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Neo4j-Meeting---17.04.2023)
-- [Meeting 8 - 03.05.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-8---03.05.2023)
-
+- [Meeting 8 - 24.04.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-8-24.04.2023)
+- [Meeting 9 - 03.05.2023](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Meeting-9---03.05.2023)
 
 </details>
 

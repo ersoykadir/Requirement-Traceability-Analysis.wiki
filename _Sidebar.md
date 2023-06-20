@@ -9,6 +9,7 @@
   * [Kadir Ersoy](https://github.com/ersoykadir)
   * [Ecenur Sezer](https://github.com/codingAku)
 
+## [Paper Related Resources](https://github.com/ersoykadir/Requirement-Traceability-Analysis/wiki/Paper-Related-Resources)
 
 ## Meeting Notes
 
